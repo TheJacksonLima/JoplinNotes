@@ -10,7 +10,7 @@
 |---|---|---|---|
 | Java + Spring Boot | Active | [Java roadmap](%5BMaestrIA%5D%20Java_Spring%20boot/Roadmap.md) | Finish the existing Payment-domain project and prepare for Java OCP |
 | Oracle SQL + PL/SQL | Active | [Oracle roadmap](%5BMaestrIA%5D%20Oracle/Oracle_SQL_PLSQL_90_Day_Master_Roadmap.md) | Senior database development, tuning and interviews; later PL/SQL certification |
-| AI & WMS | Primary focus | [WMS integration lab](%5BMaestrIA%5D%20WMS-Project/WMS_Catalyst_Integration_Lab_30_Day_Roadmap.md) + [Anthropic Partner Academy](https://anthropic-partners.skilljar.com/) | Claude Certified Developer – Foundations, Spring AI and WMS proficiency |
+| AI & WMS | Primary focus | [AI & WMS roadmap](IA-WMS/AI_WMS_Mastery_Roadmap.md) + [WMS integration lab](%5BMaestrIA%5D%20WMS-Project/WMS_Catalyst_Integration_Lab_30_Day_Roadmap.md) + [Anthropic Partner Academy](https://anthropic-partners.skilljar.com/) | Claude Certified Developer – Foundations, Spring AI and WMS proficiency |
 | Tech Lead / Microservices | Paused | [Microservices notes](%5BMaestrIA%5D%20Microservices-Design-Patterns/) | Resume later; preserve existing work |
 
 The existing WMS lab is a 30-session functional/technical plan, not the Claude exam syllabus. Integrate selected WMS exercises into the 12-week AI track rather than treating the lab as a fourth active track. Keep Java's Payment domain and Oracle's existing practice schema unchanged. Use synthetic WMS data and independent code.
@@ -47,7 +47,7 @@ Java/Oracle forecasts assume three sessions every week, no missed sessions, and 
 
 ## 12-week coordination calendar
 
-Java and Oracle ranges are planning targets, not completed work. AI themes are provisional until checked against the official **Developer Foundations** exam guide; do not reuse Architect exam weights as Developer weights.
+Java and Oracle ranges are planning targets, not completed work. AI themes are aligned with the Developer Foundations guide v1.1 effective December 7, 2026; see the [detailed AI & WMS roadmap](IA-WMS/AI_WMS_Mastery_Roadmap.md) for the authoritative daily schedule and exam domains.
 
 | Week | Dates | Java days | Oracle days | AI & WMS focus |
 |---:|---|---|---|---|
