@@ -70,6 +70,7 @@ Java and Oracle ranges are planning targets, not completed work. AI themes are a
 - Java: resume at the next unfinished day. Follow the existing explain/implement/interview rubric and preserve the Payment codebase continuity.
 - Oracle: resume at the next unfinished session. Write SQL or PL/SQL, inspect/tune results, and follow the existing interview-focused rubric.
 - Keep English technical explanations and short interview practice inside the scheduled blocks.
+- For all current and future technical interview sessions, read and apply the [Technical Interview PREP Rule](Technical_Interview_PREP_Rule.md) before starting the mock interview; use its weighted scoring, feedback protocol, and end-of-session review.
 - If a session is missed, resume the sequence on the next assigned day; no double sessions or Sunday catch-up obligation.
 - On busy weeks use 60-minute blocks (12h total) and shrink optional WMS features before sacrificing official exam preparation.
 - Review every Saturday inside the last AI block. Reforecast remaining sessions rather than inventing progress.
