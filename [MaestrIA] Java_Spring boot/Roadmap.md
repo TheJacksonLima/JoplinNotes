@@ -26,7 +26,7 @@ The original Month 1 plan was strong on Collections, Generics, exceptions, funct
 
 Day 11 is anchored to **2026-09-22** (completed; slipped from its original 2026-09-17 target). Days 13–14 were completed on **2026-09-28** (planned 2026-09-24/25). Day 15 slipped from 2026-09-29 and was completed on **2026-09-30**. Day 16 slipped from its 2026-10-01 slot (no sessions Oct 1–3) and again from its rescheduled 2026-10-05 slot; it was completed on **2026-10-07**. Day 17 was completed the same day, one day ahead of its 2026-10-08 slot, so Days 18–90 moved back one study day: Day 18 is now **2026-10-08** and Day 90 is **2026-12-31**. Days 18 and 19 were completed on schedule (**2026-10-08** and **2026-10-09**). Study days run Monday–Saturday; Sundays are rest days and are not numbered.
 
-**From Day 20 onward, planned dates are fixed.** When a session slips, the remaining dates are no longer moved; instead each finished day records its actual date as `**Planned date:** <plan> (completed <actual>)`, and its index row notes the delay, so the gap between plan and reality stays visible. Day 20 (planned 2026-10-10) was completed on **2026-10-22**, 10 study days late. Day 21 (planned 2026-10-12) was completed on **2026-10-23**, also 10 study days late. Day 22 (planned 2026-10-13) was completed on **2026-11-09**, 23 study days late. Day 23 (planned 2026-10-14) was completed on **2026-11-10**, also 23 study days late. Day 24 (planned 2026-10-15) was completed on **2026-11-11**, also 23 study days late. Day 25 (planned 2026-10-16) was completed on **2026-11-12**, also 23 study days late. Day 26 (planned 2026-10-17) was completed on **2026-11-13**, also 23 study days late. Day 27 (planned 2026-10-19) was completed on **2026-11-16**, 24 study days late. Day 28 (planned 2026-10-20) was completed on **2026-11-19**, 26 study days late. Day 29 (planned 2026-10-21) was completed on **2026-11-20**, also 26 study days late. Day 30 (planned 2026-10-22) was completed on **2026-11-23**, 27 study days late. Day 31 (planned 2026-10-23) was completed on **2026-11-24**, also 27 study days late. Day 32 (planned 2026-10-24) is **in progress** as of **2026-12-09**, 39 study days behind. Day 32 and later keep their original planned dates. Still don't cram two sessions into one day to catch up.
+**From Day 20 onward, planned dates are fixed.** When a session slips, the remaining dates are no longer moved; instead each finished day records its actual date as `**Planned date:** <plan> (completed <actual>)`, and its index row notes the delay, so the gap between plan and reality stays visible. Day 20 (planned 2026-10-10) was completed on **2026-10-22**, 10 study days late. Day 21 (planned 2026-10-12) was completed on **2026-10-23**, also 10 study days late. Day 22 (planned 2026-10-13) was completed on **2026-11-09**, 23 study days late. Day 23 (planned 2026-10-14) was completed on **2026-11-10**, also 23 study days late. Day 24 (planned 2026-10-15) was completed on **2026-11-11**, also 23 study days late. Day 25 (planned 2026-10-16) was completed on **2026-11-12**, also 23 study days late. Day 26 (planned 2026-10-17) was completed on **2026-11-13**, also 23 study days late. Day 27 (planned 2026-10-19) was completed on **2026-11-16**, 24 study days late. Day 28 (planned 2026-10-20) was completed on **2026-11-19**, 26 study days late. Day 29 (planned 2026-10-21) was completed on **2026-11-20**, also 26 study days late. Day 30 (planned 2026-10-22) was completed on **2026-11-23**, 27 study days late. Day 31 (planned 2026-10-23) was completed on **2026-11-24**, also 27 study days late. Day 32 (planned 2026-10-24) was completed on **2026-12-09**, 39 study days late. Day 33 and later keep their original planned dates. Still don't cram two sessions into one day to catch up.
 
 ## Codebase continuity rule
 
@@ -73,7 +73,7 @@ From Day 17 onward, the hands-on work evolves **one codebase built around the Pa
 | 29 | ✅ Done (+26 study days) | completed | Dynamic proxies and method interception concept | AOP, @Aspect, cross-cutting concerns | Java: Object Oriented Programming → Annotations / Dynamic Binding; Spring: Introduction → Spring AOP | [Reflection Proxies and Spring AOP](./%5BDay%2029%5D%20Reflection%20Proxies%20and%20Spring%20AOP.md) |
 | 30 | ✅ Done (+27 study days) | completed | JVM process, heap/stack/class loading overview | SpringApplication startup, ApplicationContext, autoconfiguration report, Actuator intro | Java: Lifecycle of a Program / Java Memory Model (preview); Spring: Spring Boot / Autoconfiguration / Actuators / Embedded Server | [JVM and Spring Boot Startup Checkpoint](./%5BDay%2030%5D%20JVM%20and%20Spring%20Boot%20Startup%20Checkpoint.md) |
 | 31 | ✅ Done (+27 study days) | completed | JDBC connection/statement/result-set lifecycle | Spring DataSource and JdbcTemplate | Java: Database Access → JDBC; Spring: Spring Data JDBC / Spring Data | [JDBC DataSource JdbcTemplate Payment Domain](./%5BDay%2031%5D%20JDBC%20DataSource%20JdbcTemplate%20Payment%20Domain.md) |
-| 32 | 🟡 In progress (+39 study days) | 2026-10-24 | PreparedStatement, parameter binding, transaction boundaries | Spring Data JDBC repositories | Java: Database Access → JDBC; Spring: Spring Data JDBC | [Prepared Statements and Spring Data JDBC](./%5BDay%2032%5D%20Prepared%20Statements%20and%20Spring%20Data%20JDBC.md) |
+| 32 | ✅ Done (+39 study days) | completed | PreparedStatement, parameter binding, transaction boundaries | Spring Data JDBC repositories | Java: Database Access → JDBC; Spring: Spring Data JDBC | [Prepared Statements and Spring Data JDBC](./%5BDay%2032%5D%20Prepared%20Statements%20and%20Spring%20Data%20JDBC.md) |
 | 33 | ⬜ Upcoming | 2026-10-26 | POJO identity and object mapping concepts | @Entity, @Id, repository basics | Java: Database Access → Hibernate / Spring Data JPA; Spring: Hibernate / Spring Data JPA | — |
 | 34 | ⬜ Upcoming | 2026-10-27 | Object reachability and lifecycle review | Transient, managed, detached, removed; persistence context | Java: Object Oriented Programming → Object Lifecycle; Spring: Entity Lifecycle / Hibernate | — |
 | 35 | ⬜ Upcoming | 2026-10-28 | Set/List semantics in aggregates | @OneToMany, @ManyToOne, ownership | Java: Collections; Spring: Relationships / Spring Data JPA | — |
@@ -1056,13 +1056,13 @@ Add H2 as a test/runtime dependency, run it, then reproduce the query with `Jdbc
 - [ ] Answer 3–5 interview questions or review a short code sample.
 - [ ] Generate the detailed Joplin note, manual-note version, and Anki TSV.
 
-## Day 32 — Prepared Statements + Spring Data JDBC 🟡
+## Day 32 — Prepared Statements + Spring Data JDBC ✅
 
-**Planned date:** 2026-10-24  
+**Planned date:** 2026-10-24 (completed 2026-12-09)  
 **Java track:** PreparedStatement, parameter binding, transaction boundaries  
 **Spring track:** Spring Data JDBC repositories  
 **roadmap.sh mapping:** Java — Database Access → JDBC; Spring Boot — Spring Data JDBC  
-**Status:** in progress as of 2026-12-09 (+39 study days vs. plan). Done: Part A theory + oral interview (~8/10), Spring Data JDBC study, detailed note. Pending: local verification of the JDBC/CRUD mini-labs and POST/DELETE endpoints, one break/debug experiment, Part B PREP interview, Anki deck.  
+**Status:** completed on 2026-12-09 (+39 study days vs. plan), by learner decision. Part A theory and oral interview (~8/10), Spring Data JDBC study, implementation, and detailed/manual notes are complete. Source reviewed on main; runtime execution and intentional rollback/break verification were not independently confirmed. Part B PREP interview and Anki deck remain review items, not blockers for Day 33.  
 **Note:** [Prepared Statements and Spring Data JDBC](./%5BDay%2032%5D%20Prepared%20Statements%20and%20Spring%20Data%20JDBC.md)  
 **Code:** `src/spring/day32_prepared_statements_spring_data_jdbc` — Day 31 module extended: `mini_lab.day32.PreparedStatementDemo` (parameter binding, manual commit/rollback); `Payment` mapped with `@Table`/`@Id` and an identity column in `schema.sql`; `PaymentRepository extends ListCrudRepository<Payment, Long>` with derived queries `findByAmountGreaterThan` and `findByMethod`; `PaymentController` adds create, update and delete endpoints
 
@@ -1088,10 +1088,13 @@ Run against your H2 setup, then define a Spring Data JDBC `CrudRepository<Proper
 
 ### Done when
 
-- [ ] Explain the concept in English without notes.
-- [ ] Run/implement the mini-lab and intentionally change or break one thing.
-- [ ] Answer 3–5 interview questions or review a short code sample.
-- [ ] Generate the detailed Joplin note, manual-note version, and Anki TSV.
+- [x] Explain the Part A concepts in English without notes (oral interview).
+- [x] Implement the mini-lab and review the repository code.
+- [ ] Follow-up review: verify the intentional failure/rollback and endpoint behavior locally.
+- [x] Answer 3–5 interview questions or review a short code sample (Part A oral interview and source review).
+- [ ] Follow-up review: Part B PREP interview.
+- [x] Generate the detailed Joplin note and manual-note version.
+- [ ] Follow-up review: Anki TSV.
 
 ## Day 33 — JPA/Hibernate Entity Basics ⬜
 
