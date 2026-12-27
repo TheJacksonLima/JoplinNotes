@@ -10,7 +10,7 @@
 |---|---|---|---|
 | Java + Spring Boot | Active | [Java roadmap](%5BMaestrIA%5D%20Java_Spring%20boot/Roadmap.md) | Finish the existing Payment-domain project and prepare for Java OCP |
 | Oracle SQL + PL/SQL | Active | [Oracle roadmap](%5BMaestrIA%5D%20Oracle/Oracle_SQL_PLSQL_90_Day_Master_Roadmap.md) | Senior database development, tuning and interviews; later PL/SQL certification |
-| AI Engineering | Primary focus | [AI Engineering roadmap](IA-WMS/AI_WMS_Mastery_Roadmap.md) + [Anthropic Partner Academy](https://anthropic-partners.skilljar.com/) | Claude Certified Developer – Foundations, Spring AI and applied AI engineering proficiency |
+| AI Engineering | Primary focus | [AI Engineering roadmap](%5BMaestrIA%5D%20AI/AI_Engineering_Mastery_Roadmap.md) + [Anthropic Partner Academy](https://anthropic-partners.skilljar.com/) | Claude Certified Developer – Foundations, Spring AI and applied AI engineering proficiency |
 | Tech Lead / Microservices | Paused | [Microservices notes](%5BMaestrIA%5D%20Microservices-Design-Patterns/) | Resume later; preserve existing work |
 
 The AI track is exclusively focused on AI engineering and Claude certification, with a standalone, domain-neutral AI Engineering Lab. The prior WMS integration lab is retained as an independent historical resource, not an active track. Keep Java's Payment domain and Oracle's existing practice schema unchanged. Use synthetic or public test data and independently developed code.
@@ -47,7 +47,7 @@ Java/Oracle forecasts assume three sessions every week, no missed sessions, and 
 
 ## 12-week coordination calendar
 
-Java and Oracle ranges are planning targets, not completed work. AI themes are aligned with the Developer Foundations guide v1.1 effective December 7, 2026; see the [detailed AI Engineering roadmap](IA-WMS/AI_WMS_Mastery_Roadmap.md) for the authoritative daily schedule and exam domains.
+Java and Oracle ranges are planning targets, not completed work. AI themes are aligned with the Developer Foundations guide v1.1 effective December 7, 2026; see the [detailed AI Engineering roadmap](%5BMaestrIA%5D%20AI/AI_Engineering_Mastery_Roadmap.md) for the authoritative daily schedule and exam domains.
 
 | Week | Dates | Java days | Oracle days | AI Engineering focus |
 |---:|---|---|---|---|
