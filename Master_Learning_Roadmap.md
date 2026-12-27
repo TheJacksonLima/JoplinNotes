@@ -1,7 +1,8 @@
 # Master Learning Roadmap — Coordination Plan
 
-**Start:** 2026-12-07  
-**Review horizon:** 2027-02-28 (12 weeks)  
+**Java/Oracle coordination baseline:** 2026-12-07 (unchanged)  
+**AI start:** Monday, 2026-12-28  
+**Review horizon:** 2027-03-21 (12 AI weeks; 15 weeks from the Java/Oracle baseline)  
 **Purpose:** coordinate existing learning tracks, not replace their curricula or projects.
 
 ## Active tracks and source of truth
@@ -17,7 +18,7 @@ The AI track is exclusively focused on AI engineering and Claude certification, 
 
 ## Weekly schedule
 
-Default: 90 minutes per block; AI Monday–Saturday, Java and Oracle alternating. Sunday off.
+Default: 90 minutes per block; AI Monday–Saturday starting December 28, Java and Oracle alternating on their existing cadence. Sunday off. The first three coordination weeks remain Java/Oracle baseline forecasts, not AI study commitments.
 
 | Day | Block 1 | Block 2 | Total |
 |---|---|---|---:|
@@ -30,7 +31,7 @@ Default: 90 minutes per block; AI Monday–Saturday, Java and Oracle alternating
 | Sunday | Rest | Rest | 0h |
 | **Weekly total** | **9h AI** | **4.5h Java + 4.5h Oracle** | **18h** |
 
-Over 12 weeks: AI 108h, Java 54h (36 sessions), Oracle 54h (36 sessions), total 216h. Academy time is included in AI hours.
+During the 12-week AI study window (Dec 28–Mar 21): AI 108h, Java 54h (36 sessions), Oracle 54h (36 sessions), total 216h at the existing cadence. Across the full 15-week coordination forecast from Dec 7: AI 108h, Java 67.5h (45 sessions), Oracle 67.5h (45 sessions), total 243h if no sessions are missed. Academy time is included in AI hours; these figures are planned, not logged progress.
 
 ## Starting checkpoints and completion forecasts
 
@@ -40,29 +41,32 @@ Repository snapshot on 2026-12-06: Java Day 31 is recorded complete; Oracle Day 
 |---|---|---|
 | Java | Days 32–90: 59 sessions | 2027-04-21 (20 study weeks) |
 | Oracle | Days 02–65: 64 sessions | 2027-05-06 (22 study weeks) |
-| AI Engineering | 12-week program, 108h planned | 2027-02-28 target; 108h budget |
-| Claude Developer Foundations | Exam preparation and official exam | February 2027, contingent on readiness and registration |
+| AI Engineering | 12-week program, 108h planned | 2027-03-21 target; 108h budget |
+| Claude Developer Foundations | Exam preparation and official exam | March 2027, contingent on readiness and registration |
 
 Java/Oracle forecasts assume three sessions every week, no missed sessions, and one roadmap session per block. The Oracle file name says 90 days but the actual revised syllabus contains 65 sessions. Existing source-roadmap dates remain historical; this document governs the new cadence. Completion is not the same as certification readiness.
 
-## 12-week coordination calendar
+## 15-week coordination calendar (12 AI study weeks)
 
-Java and Oracle ranges are planning targets, not completed work. AI themes are aligned with the Developer Foundations guide v1.1 effective December 7, 2026; see the [detailed AI Engineering roadmap](%5BMaestrIA%5D%20AI/AI_Engineering_Mastery_Roadmap.md) for the authoritative daily schedule and exam domains.
+Java and Oracle ranges retain the original cadence and are planning targets, not completed work. AI Week 1 is coordination Week 4 (Dec 28); AI themes are aligned with the Developer Foundations guide v1.1 effective December 7, 2026; see the [detailed AI Engineering roadmap](%5BMaestrIA%5D%20AI/AI_Engineering_Mastery_Roadmap.md) for the authoritative daily schedule and exam domains.
 
-| Week | Dates | Java days | Oracle days | AI Engineering focus |
+| Coordination week | Dates | Java days (forecast) | Oracle days (forecast) | AI Engineering focus |
 |---:|---|---|---|---|
-| 1 | Dec 7–13 | 32–34 | 02–04 | FDE, official Developer guide, LLM fundamentals, AI application architecture |
-| 2 | Dec 14–20 | 35–37 | 05–07 | Claude API, Spring AI ChatClient, application integration |
-| 3 | Dec 21–27 | 38–40 | 08–10 | Prompt engineering, structured output, validation |
-| 4 | Dec 28–Jan 3 | 41–43 | 11–13 | Claude Code, extensions, AI-assisted development, FDE progress |
-| 5 | Jan 4–10 | 44–46 | 14–16 | Tool calling, validation, safe execution |
-| 6 | Jan 11–17 | 47–49 | 17–19 | MCP integration, diagnostic assessment |
-| 7 | Jan 18–24 | 50–52 | 20–22 | Agent SDK and workflow orchestration |
-| 8 | Jan 25–31 | 53–55 | 23–25 | RAG, context engineering, grounded document Q&A |
-| 9 | Feb 1–7 | 56–58 | 26–28 | Evaluation, reliability, failure simulation |
-| 10 | Feb 8–14 | 59–61 | 29–31 | Production AI, security, testing, exam gaps |
-| 11 | Feb 15–21 | 62–64 | 32–34 | Official Developer prep and timed practice |
-| 12 | Feb 22–28 | 65–67 | 35–37 | Final mocks, targeted review and exam if ready |
+| 1 | Dec 7–13 | 32–34 | 02–04 | Not started — Dec 28 launch |
+| 2 | Dec 14–20 | 35–37 | 05–07 | Not started — Dec 28 launch |
+| 3 | Dec 21–27 | 38–40 | 08–10 | Not started — Dec 28 launch |
+| 4 | Dec 28–Jan 3 | 41–43 | 11–13 | AI Week 1: FDE, official Developer guide, LLM fundamentals, AI application architecture |
+| 5 | Jan 4–10 | 44–46 | 14–16 | AI Week 2: Claude API, Spring AI ChatClient, application integration |
+| 6 | Jan 11–17 | 47–49 | 17–19 | AI Week 3: Prompt engineering, structured output, validation |
+| 7 | Jan 18–24 | 50–52 | 20–22 | AI Week 4: Claude Code, extensions, AI-assisted development, FDE progress |
+| 8 | Jan 25–31 | 53–55 | 23–25 | AI Week 5: Tool calling, validation, safe execution |
+| 9 | Feb 1–7 | 56–58 | 26–28 | AI Week 6: MCP integration, diagnostic assessment |
+| 10 | Feb 8–14 | 59–61 | 29–31 | AI Week 7: Agent SDK and workflow orchestration |
+| 11 | Feb 15–21 | 62–64 | 32–34 | AI Week 8: RAG, context engineering, grounded document Q&A |
+| 12 | Feb 22–28 | 65–67 | 35–37 | AI Week 9: Evaluation, reliability, failure simulation |
+| 13 | Mar 1–7 | 68–70 | 38–40 | AI Week 10: Production AI, security, testing, exam gaps |
+| 14 | Mar 8–14 | 71–73 | 41–43 | AI Week 11: Official Developer prep and timed practice |
+| 15 | Mar 15–21 | 74–76 | 44–46 | AI Week 12: Final mocks, targeted review and exam if ready |
 
 ## Execution rules
 
@@ -78,12 +82,14 @@ Java and Oracle ranges are planning targets, not completed work. AI themes are a
 
 ## Milestones and redistribution
 
+Week numbers below refer to the AI study program starting December 28, not the earlier coordination baseline.
+
 - Week 1: obtain Developer Foundations exam blueprint and establish baseline; confirm Academy access and exam eligibility.
 - Week 4: aim to complete FDE learning path; assess retention and adjust workload.
 - Week 6: timed diagnostic using Developer-specific material.
 - Week 10: confirm exam scope, voucher, booking and readiness.
 - Weeks 11–12: prioritize mocks and corrections; target at least 85% consistently on representative practice questions (personal benchmark, not official passing score).
-- Once AI certification and the initial AI roadmap are complete, keep 3h/week AI maintenance and redistribute the released 6h equally to Java and Oracle (7.5h/week each, five 90-minute sessions). With no slippage, Java's remaining 23 sessions take five weeks and Oracle's remaining 28 sessions take six weeks from March 1. Indicative completion: Java early April, Oracle mid-April 2027. Replan based on actual progress.
+- Once AI certification and the initial AI roadmap are complete, keep 3h/week AI maintenance and redistribute the released 6h equally to Java and Oracle (7.5h/week each, five 90-minute sessions). Redistribution starts no earlier than March 22, 2027 and only after the AI readiness/certification conditions are met. If the original Java/Oracle cadence has held through March 21, the forecast would leave 14 Java sessions and 19 Oracle sessions (roughly three and four weeks at the redistributed pace). Recalculate using actual remaining sessions rather than assuming progress.
 - Once Java finishes, use available time for Oracle or dedicated Java OCP preparation, not automatically for another new track.
 
 ## Certification backlog (not active study commitments)
@@ -98,9 +104,9 @@ Java and Oracle ranges are planning targets, not completed work. AI themes are a
 
 AI certification specialization is Claude only. Kubernetes and AWS remain future tracks. Exact exam names, requirements, costs and dates should be verified before enrollment.
 
-## Weekly review template
+## Weekly review template (AI weeks, beginning Dec 28)
 
-| Week | AI hours / lessons / lab | Java completed days | Oracle completed days | Mock score / gaps | Next action |
+| AI week | AI hours / lessons / lab | Java completed days | Oracle completed days | Mock score / gaps | Next action |
 |---|---|---|---|---|---|
 | 1 | | | | | |
 | 2 | | | | | |
